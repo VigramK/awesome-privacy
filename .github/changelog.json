@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:13:20Z",
+  "generatedAt": "2026-12-27T18:51:01Z",
   "processedShas": [
     "02125ec429ec1ce9c5acdec1604703cb058a7887",
     "02231fb0a59ee43f93c6d0143640284cb7587d71",
@@ -574,7 +574,23 @@
     940,
     941,
     944,
-    945
+    945,
+    947,
+    948,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954,
+    955,
+    956,
+    957,
+    958,
+    959,
+    963,
+    964,
+    974
   ],
   "entries": [
     {
@@ -7918,6 +7934,156 @@
   ],
   "rejections": [
     {
+      "date": "2026-12-27",
+      "title": "Add Zytto: PII masking proxy for AI coding CLIs",
+      "pr": {
+        "number": 974,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/974",
+        "author": "webinadvance",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/13118610?v=4"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Add rpv to Video Players",
+      "pr": {
+        "number": 964,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/964",
+        "author": "pedronalis",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/170202564?v=4"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Add PhotoCloak to Metadata Removal",
+      "pr": {
+        "number": 963,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/963",
+        "author": "xiaomo945",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/283733357?v=4"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Add Pax DNS & WebRTC Leak Test in Online Tools",
+      "pr": {
+        "number": 959,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/959",
+        "author": "Moore-developers",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/189973447?v=4"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Add Audio Visualizer Online to Creativity > Audio Editors & Recorders",
+      "pr": {
+        "number": 958,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/958",
+        "author": "soler-yang",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/57783308?v=4"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Add Falsefloor to Password Managers",
+      "pr": {
+        "number": 957,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/957",
+        "author": "ardatarhan",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/273445926?v=4"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Adds IronVault to Password Managers (Notable Mentions)",
+      "pr": {
+        "number": 956,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/956",
+        "author": "Sakun33",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/222474906?v=4"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Add Noteelus to Digital Notes",
+      "pr": {
+        "number": 955,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/955",
+        "author": "MattAzerty",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/21226834?v=4"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Add Mooziac under Music Players",
+      "pr": {
+        "number": 954,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/954",
+        "author": "shirkeharsh",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/38259243?v=4"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Add VeerSwap to Crypto Exchanges notableMentions",
+      "pr": {
+        "number": 953,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/953",
+        "author": "naonao7k7k-cloud",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/360935287?v=4"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Add Avernic Privacy in Online Tools",
+      "pr": {
+        "number": 952,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/952",
+        "author": "ShieldAI997",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/299508012?v=4"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Adds priveSIM to Virtual Phone Numbers",
+      "pr": {
+        "number": 950,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/950",
+        "author": "privesim",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/365324417?v=4"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Add DarkVPS to Cloud Hosting",
+      "pr": {
+        "number": 949,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/949",
+        "author": "DarkVPS-Hosting",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/369346021?v=4"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Adds Fingerprint to Online Tools",
+      "pr": {
+        "number": 948,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/948",
+        "author": "morgunovtech",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/207902782?v=4"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Add 'optout-homelab' service to awesome-privacy.yml",
+      "pr": {
+        "number": 947,
+        "url": "https://github.com/lissy93/awesome-privacy/pull/947",
+        "author": "onepulp",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/60107989?v=4"
+      }
+    },
+    {
       "date": "2026-12-13",
       "title": "Add Nulltrace (zero-log DNS/WebRTC/IPv6 leak test & browser shield)",
       "pr": {
@@ -8809,16 +8975,6 @@
     },
     {
       "date": "2026-09-07",
-      "title": "Add toxee to P2P Messaging notable mentions",
-      "pr": {
-        "number": 803,
-        "url": "https://github.com/lissy93/awesome-privacy/pull/803",
-        "author": "agentx-icu",
-        "authorAvatar": "https://avatars.githubusercontent.com/u/31703786?v=4"
-      }
-    },
-    {
-      "date": "2026-09-07",
       "title": "Add Btwinus in P2P Messaging",
       "pr": {
         "number": 802,
@@ -8905,16 +9061,6 @@
         "url": "https://github.com/lissy93/awesome-privacy/pull/790",
         "author": "Feghal",
         "authorAvatar": "https://avatars.githubusercontent.com/u/16435721?v=4"
-      }
-    },
-    {
-      "date": "2026-09-03",
-      "title": "Adds Refentra to Metadata Removal",
-      "pr": {
-        "number": 789,
-        "url": "https://github.com/lissy93/awesome-privacy/pull/789",
-        "author": "MarcoRysz",
-        "authorAvatar": "https://avatars.githubusercontent.com/u/193014657?v=4"
       }
     },
     {
